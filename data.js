@@ -424,6 +424,17 @@ const boardData = [
 
 const feedData = [
   {
+    id: "2026-airport-ladder-academic-research-guide",
+    code: "ACADEMIC-2026",
+    date: "2026-11-23",
+    cat: "avoid",
+    title: "2026机场推荐与梯子推荐学术指南：文献检索、网课会议与跨区科研稳连实战",
+    summary: "2026年最新留学科研与学术访问网络稳连实战指南。深度剖析外文文献检索、国际学术会议、海外公开课与校园网分流策略，提供晚高峰低丢包保障、学术账号隔离与主备容灾自检清单。",
+    proCon: "巡检小组直白点评：查文献、开跨国线上研讨不必反复折腾节点！抓住晚高峰低丢包与平稳吞吐，严格做好知网等校内资源双向分流，搭配独立账号与备用方案，为科研论文护航。",
+    url: "/articles/2026-airport-ladder-academic-research-guide.html",
+    gooseScore: 5
+  },
+  {
     id: "2026-airport-ladder-subscription-routing-guide",
     code: "SUB-ROUTING-2026",
     date: "2026-11-19",
