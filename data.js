@@ -424,6 +424,17 @@ const boardData = [
 
 const feedData = [
   {
+    id: "2026-shadowrocket-xiaohuojian-jichang-tuijian",
+    code: "SHADOWROCKET-2026",
+    date: "2026-11-26",
+    cat: "avoid",
+    title: "Shadowrocket 机场推荐与 2026 梯子推荐指南：小火箭订阅配置、手机稳连与避坑实操",
+    summary: "围绕“Shadowrocket 机场推荐”“小火箭机场推荐”“小火箭订阅推荐”“Shadowrocket 节点推荐”以及“手机梯子推荐”“2026 机场推荐”“稳定机场推荐”展开，解析小火箭订阅超时、手机跨区风控与分流排障方法。",
+    proCon: "巡检小组直白点评：移动端 Wi-Fi 与 4G/5G 频繁切换，最怕订阅超时与跨区风控！抓住晚高峰低丢包与节点地区一致性，理顺小火箭国内外直连分流与主备容灾，手机稳连省心很多。",
+    url: "/articles/2026-shadowrocket-xiaohuojian-jichang-tuijian.html",
+    gooseScore: 5
+  },
+  {
     id: "2026-airport-ladder-academic-research-guide",
     code: "ACADEMIC-2026",
     date: "2026-11-23",
