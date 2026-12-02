@@ -11,7 +11,7 @@ const boardData = [
     price: "￥14.70 /月 (7折码 HQ66)",
     gooseScore: 5,
     promoCode: "HQ66",
-    url: "/go.html?id=huanqiuti",
+    url: "/go/huanqiuti",
     affTargetUrl: "https://123pps01.huanqiutiaff.com/#/?code=j5VBUvw0"
   },
   {
@@ -25,7 +25,7 @@ const boardData = [
     price: "￥16.10 /月 (7折码 dly88)",
     gooseScore: 5,
     promoCode: "dly88",
-    url: "/go.html?id=dalaoyun",
+    url: "/go/dalaoyun",
     affTargetUrl: "https://ppsvip01.dalaoyunaff.com/#/?code=Iz1GlCVa"
   },
   {
@@ -39,7 +39,7 @@ const boardData = [
     price: "￥15.40 /月 (7折码 yjx888)",
     gooseScore: 5,
     promoCode: "yjx888",
-    url: "/go.html?id=yunjiexian",
+    url: "/go/yunjiexian",
     affTargetUrl: "https://pp01.yunjiexianaff.com/#/?code=6Y9vSMcc"
   },
   {
@@ -53,7 +53,7 @@ const boardData = [
     price: "￥15.40 /月 (7折码 sds88)",
     gooseScore: 5,
     promoCode: "sds88",
-    url: "/go.html?id=shandianshu",
+    url: "/go/shandianshu",
     affTargetUrl: "https://ppsvip01.shandianshuaff.com/#/?code=QbLF8tjB"
   },
   {
@@ -67,7 +67,7 @@ const boardData = [
     price: "￥16.10 /月 (7折码 sx0077)",
     gooseScore: 5,
     promoCode: "sx0077",
-    url: "/go.html?id=shenxing",
+    url: "/go/shenxing",
     affTargetUrl: "https://pps123.shenxingaff.com/#/?code=6tQ7zHUc"
   },
   {
@@ -81,7 +81,7 @@ const boardData = [
     price: "￥15.40 /月 (7折码 ll88)",
     gooseScore: 5,
     promoCode: "ll88",
-    url: "/go.html?id=liulianyun",
+    url: "/go/liulianyun",
     affTargetUrl: "https://123pp01.liulianyunaff.com/#/?code=MsZP3u7G"
   },
   {
@@ -95,7 +95,7 @@ const boardData = [
     price: "￥20.00 /月起 (8折码 yt88)",
     gooseScore: 5,
     promoCode: "yt88",
-    url: "/go.html?id=yuntu",
+    url: "/go/yuntu",
     affTargetUrl: "https://super.ytjcok.org/#/register?code=poKwFVTv"
   },
   {
@@ -109,7 +109,7 @@ const boardData = [
     price: "￥6.00 /月起 (8折码 GNT80)",
     gooseScore: 5,
     promoCode: "GNT80",
-    url: "/go.html?id=guangnianti",
+    url: "/go/guangnianti",
     affTargetUrl: "https://gnt001.gntvipaff.cc/#/?code=PQhPFDhO"
   },
   {
@@ -123,7 +123,7 @@ const boardData = [
     price: "￥6.40 /月起 (8折码 JLY888)",
     gooseScore: 5,
     promoCode: "JLY888",
-    url: "/go.html?id=jilianyun",
+    url: "/go/jilianyun",
     affTargetUrl: "https://haozevpn.jlyvipaff.com/#/?code=jwCMOvQO"
   },
   {
@@ -137,7 +137,7 @@ const boardData = [
     price: "￥12.00 /月起 (暗号 WPugVZUe)",
     gooseScore: 5,
     promoCode: "WPugVZUe",
-    url: "/go.html?id=kunpeng",
+    url: "/go/kunpeng",
     affTargetUrl: "https://kunpengjiasu.com/#/register?code=WPugVZUe"
   },
   {
@@ -151,7 +151,7 @@ const boardData = [
     price: "￥8.00 /月起 (暗号 sFKkfEYs)",
     gooseScore: 5,
     promoCode: "sFKkfEYs",
-    url: "/go.html?id=kexinyun",
+    url: "/go/kexinyun",
     affTargetUrl: "https://everett7623.kosingaff.com/#/?code=sFKkfEYs"
   },
   {
@@ -165,7 +165,7 @@ const boardData = [
     price: "￥8.00 /月起 (8折码 vpsknow)",
     gooseScore: 4,
     promoCode: "vpsknow",
-    url: "/go.html?id=kuaili",
+    url: "/go/kuaili",
     affTargetUrl: "https://fanxiaobin.kuailiaff.com/#/?code=e0cAmK7F"
   },
   {
@@ -179,7 +179,7 @@ const boardData = [
     price: "￥10.20 /月起 (85折码 sy888)",
     gooseScore: 5,
     promoCode: "sy888",
-    url: "/go.html?id=shunyun",
+    url: "/go/shunyun",
     affTargetUrl: "https://ddd.jichang.best/#/register?code=nldUZaYc"
   },
   {
@@ -193,7 +193,7 @@ const boardData = [
     price: "￥8.10 /月起 (9折码 edge88)",
     gooseScore: 4,
     promoCode: "edge88",
-    url: "/go.html?id=edgenode",
+    url: "/go/edgenode",
     affTargetUrl: "https://wep.edgenovaaff.com/#/?code=mLLL6h6F"
   },
   {
@@ -207,7 +207,7 @@ const boardData = [
     price: "￥6.75 /月起 (9折码 2026-99)",
     gooseScore: 4,
     promoCode: "2026-99",
-    url: "/go.html?id=sujie",
+    url: "/go/sujie",
     affTargetUrl: "https://pygllc.speedworldaff.cc/#/?code=kcoensXG"
   },
   {
@@ -221,7 +221,7 @@ const boardData = [
     price: "￥31.20 /月 (8折码 L5R3TJJ8UM)",
     gooseScore: 5,
     promoCode: "L5R3TJJ8UM",
-    url: "/go.html?id=flowercloud",
+    url: "/go/flowercloud",
     affTargetUrl: "https://bit.ly/3GXSiVD"
   },
   {
@@ -235,7 +235,7 @@ const boardData = [
     price: "￥12.75 /月 (85折码 fbzq2685)",
     gooseScore: 5,
     promoCode: "fbzq2685",
-    url: "/go.html?id=flyingbird",
+    url: "/go/flyingbird",
     affTargetUrl: "https://bit.ly/4oJDydt"
   },
   {
@@ -249,7 +249,7 @@ const boardData = [
     price: "￥30.60 /月 (85折码 MV3M88XZM)",
     gooseScore: 5,
     promoCode: "MV3M88XZM",
-    url: "/go.html?id=ytoo",
+    url: "/go/ytoo",
     affTargetUrl: "https://bit.ly/3RMx8wl"
   },
   {
@@ -263,7 +263,7 @@ const boardData = [
     price: "￥55.00 /月",
     gooseScore: 5,
     promoCode: "NEXIT_GOOSE",
-    url: "/go.html?id=nexitally",
+    url: "/go/nexitally",
     affTargetUrl: "https://bit.ly/479JoLM"
   },
   {
@@ -277,7 +277,7 @@ const boardData = [
     price: "￥20.00 /月",
     gooseScore: 4,
     promoCode: "zx3c",
-    url: "/go.html?id=fastlink",
+    url: "/go/fastlink",
     affTargetUrl: "https://bit.ly/3Ju3ie9"
   },
   {
@@ -291,7 +291,7 @@ const boardData = [
     price: "￥22.70 /月",
     gooseScore: 5,
     promoCode: "AMY_2026",
-    url: "/go.html?id=amytelecom",
+    url: "/go/amytelecom",
     affTargetUrl: "https://bit.ly/477rsS1"
   },
   {
@@ -305,7 +305,7 @@ const boardData = [
     price: "￥17.30 /月起",
     gooseScore: 5,
     promoCode: "IMM_GOOSE",
-    url: "/go.html?id=immtel",
+    url: "/go/immtel",
     affTargetUrl: "https://bit.ly/479KxD4"
   },
   {
@@ -319,7 +319,7 @@ const boardData = [
     price: "￥34.00 /月",
     gooseScore: 4,
     promoCode: "KURO_BUG",
-    url: "/go.html?id=kuromi",
+    url: "/go/kuromi",
     affTargetUrl: "https://bit.ly/4aqnWVG"
   },
   {
@@ -333,7 +333,7 @@ const boardData = [
     price: "￥15.00 /月",
     gooseScore: 4,
     promoCode: "LINK_CUBE",
-    url: "/go.html?id=linkcube",
+    url: "/go/linkcube",
     affTargetUrl: "https://bit.ly/3B5FN7e"
   },
   {
@@ -347,7 +347,7 @@ const boardData = [
     price: "￥29.00 /月",
     gooseScore: 4,
     promoCode: "CREAM_88",
-    url: "/go.html?id=creamdata",
+    url: "/go/creamdata",
     affTargetUrl: "https://bit.ly/47ZjWtC"
   },
   {
@@ -361,7 +361,7 @@ const boardData = [
     price: "￥20.00 /月",
     gooseScore: 4,
     promoCode: "WEST_DATA",
-    url: "/go.html?id=westdata",
+    url: "/go/westdata",
     affTargetUrl: "https://bit.ly/475KsQI"
   },
   {
@@ -375,7 +375,7 @@ const boardData = [
     price: "￥14.99 /月",
     gooseScore: 4,
     promoCode: "SSR_CLOUD",
-    url: "/go.html?id=ssrcloud",
+    url: "/go/ssrcloud",
     affTargetUrl: "https://bit.ly/480VOqI"
   },
   {
@@ -389,7 +389,7 @@ const boardData = [
     price: "￥15.00 /月",
     gooseScore: 4,
     promoCode: "mx6VTmIv",
-    url: "/go.html?id=yiyunti",
+    url: "/go/yiyunti",
     affTargetUrl: "https://bit.ly/4n3YqdU"
   },
   {
@@ -403,7 +403,7 @@ const boardData = [
     price: "￥20.00 /月",
     gooseScore: 4,
     promoCode: "LUCKIN_20",
-    url: "/go.html?id=luckin",
+    url: "/go/luckin",
     affTargetUrl: "https://bit.ly/49HL2Fz"
   },
   {
@@ -417,12 +417,23 @@ const boardData = [
     price: "￥12.00 /月",
     gooseScore: 4,
     promoCode: "POFF_GOOSE",
-    url: "/go.html?id=paofu",
+    url: "/go/paofu",
     affTargetUrl: "https://bit.ly/480Yp3W"
   }
 ];
 
 const feedData = [
+  {
+    id: "2026-haoyong-tizi-tuijian-quanpingtai-xieyi-fenliu-zhinan",
+    code: "MULTI-PLATFORM-2026",
+    date: "2026-12-02",
+    cat: "tech",
+    title: "2026 好用的梯子推荐与全平台客户端适配指南：协议选型、规则分流与晚高峰稳连实操",
+    summary: "围绕“2026 梯子推荐”“稳定梯子推荐”“好用的梯子推荐”“科学上网软件推荐”以及“2026 机场推荐”“稳定机场推荐”“老牌机场推荐”“靠谱机场推荐”展开，解析多平台客户端选型、分流防漏流、晚高峰丢包排查与防跑路自检清单。",
+    proCon: "巡检小组直白点评：同一份订阅在不同客户端体验差距大，核心在分流防漏流、节点地区固定与晚高峰低丢包！理顺单一客户端与国内外直连规则，全平台日常使用会稳定很多。",
+    url: "/articles/2026-haoyong-tizi-tuijian-quanpingtai-xieyi-fenliu-zhinan.html",
+    gooseScore: 5
+  },
   {
     id: "2026-shadowrocket-xiaohuojian-jichang-tuijian",
     code: "SHADOWROCKET-2026",
@@ -838,7 +849,7 @@ Netflix、Disney+、YouTube Premium、Hulu 等流媒体平台拥有极其严格�
     date: "2026.10",
     cat: "tech",
     title: "Android 客户端对比：Sing-box 与 Clash Meta 省电与稳定性实测",
-    summary: "拒绝安卓手机变暖手宝！硬核对比 Sing-box 极简内核与 Clash Meta 规则引擎功耗开销，提供 Sing-box JSON 导入与系统后台保活避坑指南。",
+    summary: "拒绝安卓手机变暖手宝！围绕手机梯子推荐、sing-box 机场推荐、Clash Meta 机场推荐与 v2rayNG 机场推荐，硬核对比 Sing-box 极简内核与 Clash Meta 规则引擎功耗开销，兼容 Hiddify 机场推荐与后台保活避坑。",
     proCon: "鹅的直白点评：安卓手机变暖手宝，80% 是因为跑了发热的垃圾代理内核！选对 Sing-box 或 Clash Meta 内核并关闭 Debug 日志，能让手机续航多坚挺 2 个小时。",
     gooseScore: 5,
     content: `【Android 客户端对比：Sing-box 与 Clash Meta 省电与稳定性实测】
@@ -865,7 +876,7 @@ Netflix、Disney+、YouTube Premium、Hulu 等流媒体平台拥有极其严格�
     date: "2026.10",
     cat: "tech",
     title: "iOS 必装神器：小火箭（Shadowrocket）从购买、订阅导入到按域名分流全图解",
-    summary: "iPhone/iPad 必备装机神器！避坑美区 Apple ID 登录陷阱，掌握一键唤醒与 Subscribe 订阅导入，详解按域名分流与连通性测试。",
+    summary: "iPhone/iPad 必备装机神器！覆盖小火箭机场推荐、Shadowrocket 机场推荐、Quantumult X 机场推荐（圈 X 机场推荐）、Surge 机场推荐与 Stash 机场推荐订阅导入与按域名分流测试。",
     proCon: "鹅的直白点评：iPhone 用户如果不装小火箭，网络体验相当于断了一只翅膀！别再花几十块去买破解版，美区 App Store 只需要 $2.99 就能买到这款霸榜十年的工具。",
     gooseScore: 5,
     content: `【iOS 必装神器：小火箭（Shadowrocket）从购买、订阅导入到按域名分流全图解】
@@ -895,8 +906,8 @@ Netflix、Disney+、YouTube Premium、Hulu 等流媒体平台拥有极其严格�
     date: "2026.10",
     cat: "tech",
     title: "Clash Verge Rev 配置教程：Win/Mac 客户端与订阅分流指南",
-    summary: "告别停更的旧版 CFW！全方位介绍基于 Mihomo 内核的开源神器 Clash Verge Rev，手把手教你订阅导入、TUN 虚拟网卡接管与规则分流。",
-    proCon: "鹅的直白点评：别再死守着已经停止维护的旧版 CFW 了！基于 Mihomo 内核的 Clash Verge Rev 才是桌面端的新王者，内存更低、TUN 模式一键开启、防 DNS 污染。",
+    summary: "告别停更的旧版 CFW！全方位解析电脑梯子推荐与梯子软件推荐首选 Clash Verge Rev，覆盖 Clash 机场推荐、Clash Verge 机场推荐、Clash 订阅机场推荐、Clash 节点推荐与 v2rayN 机场推荐订阅导入及 TUN 分流。",
+    proCon: "鹅的直白点评：别再死守着已经停止维护的旧版 CFW 了！基于 Mihomo 内核的 Clash Verge Rev 才是 Clash 科学上网机场桌面端的新王者，内存更低、TUN 模式一键开启、防 DNS 污染。",
     gooseScore: 5,
     content: `【Clash Verge Rev 配置教程：Win/Mac 客户端与订阅分流指南】
 
@@ -925,7 +936,7 @@ Netflix、Disney+、YouTube Premium、Hulu 等流媒体平台拥有极其严格�
     date: "2026.10",
     cat: "avoid",
     title: "小白防忽悠手册：什么是 BGP 隧道、入口中继与落地机？拆解商家的画饼术语",
-    summary: "拒绝当机场黑话的韭菜！硬核拆解代理链路入口、中继与落地三大件，扒下全网 BGP 专线、永久买断等画饼伪装，掌握去套路选型三看原则。",
+    summary: "拒绝当机场黑话的韭菜！硬核拆解代理链路入口、中继与落地三大件，区分直连机场推荐、中转机场推荐与 BGP 机场推荐的真实差异，掌握去套路梯子推荐选型三看原则。",
     proCon: "鹅的直白点评：机场圈的宣传文案堪称“当代互联网科幻文学”！什么三网 Anycast 金融级物理光纤、宇宙无限频宽……搞不懂入口中继和落地机的区别，花上百块买到的可能只是随时被拔线的共享公网中转。",
     gooseScore: 5,
     content: `【小白防忽悠手册：什么是 BGP 隧道、入口中继与落地机？拆解商家的画饼术语】
@@ -981,8 +992,8 @@ Netflix、Disney+、YouTube Premium、Hulu 等流媒体平台拥有极其严格�
     date: "2026.10",
     cat: "speed",
     title: "晚高峰丢包与断流真相：为什么公网中继在晚上 9 点会集体趴窝？",
-    summary: "拆解运营商 QoS 流量整形与加密封包丢弃机制，硬核使用 MTR 工具抓出国际出口断流凶手，实测 4 家晚高峰 0 丢包物理专线。",
-    proCon: "鹅的直白点评：白天跑满 1000M 别高兴太早！晚上 21:00 晚高峰公网出口拥堵得像十一高速公路，运营商的 QoS 限速阀门直接给你掐死。想要丝滑起飞，物理 IPLC/IEPL 专线才是唯一出路。",
+    summary: "拆解运营商 QoS 流量整形与加密封包丢弃机制，硬核使用 MTR 工具抓出国际出口断流凶手，实测 4 家晚高峰稳定机场与低延迟 0 丢包物理专线。",
+    proCon: "鹅的直白点评：白天跑满 1000M 别高兴太早！晚上 21:00 晚高峰公网出口拥堵得像十一高速公路，运营商的 QoS 限速阀门直接给你掐死。想要丝滑起飞，物理 IPLC/IEPL 专线才是晚高峰稳定机场的唯一出路。",
     gooseScore: 5,
     content: `【晚高峰丢包与断流真相：为什么公网中继在晚上 9 点会集体趴窝？】
 
@@ -1008,7 +1019,7 @@ Netflix、Disney+、YouTube Premium、Hulu 等流媒体平台拥有极其严格�
     date: "2026.10",
     cat: "avoid",
     title: "TikTok 跨境运营网络环境搭建：固定原生独享 IP 与多设备防关联配置全攻略",
-    summary: "破解 0 播放量与批量黑屏绝症！拆解 TikTok SIM 卡/MCC 识别与 WebRTC 泄露机制，打造 100% 伪装度手机，严选 4 家跨境带货节点。",
+    summary: "破解 0 播放量与批量黑屏绝症！围绕 TikTok 机场推荐实测需求，拆解 TikTok SIM 卡/MCC 识别与 WebRTC 泄露机制，打造 100% 伪装度手机，严选 4 家跨境带货节点。",
     proCon: "鹅的直白点评：用普通公网共享机场去刷 TikTok，相当于在额头上贴着“我是中国 IP 动态代理”。TikTok 的基站 SIM 卡检测和 IP 欺诈度评分能秒杀 90% 的粗糙节点。",
     gooseScore: 5,
     content: `【TikTok 跨境运营网络环境搭建：固定原生独享 IP 与多设备防关联配置全攻略】
@@ -1034,7 +1045,7 @@ Netflix、Disney+、YouTube Premium、Hulu 等流媒体平台拥有极其严格�
     date: "2026.10",
     cat: "speed",
     title: "2026 流媒体解锁指南：Netflix 非自制剧与 Disney+ 落地节点体检",
-    summary: "拒绝只给看自制剧的假解锁！揭秘流媒体 IP 降级防线与 DNS 住宅重定向技术，实操 Clash 影音策略组，体检 4 家 4K 秒开老牌航线。",
+    summary: "拒绝只给看自制剧的假解锁！围绕流媒体解锁机场推荐标准，揭秘 IP 降级防线与 DNS 住宅重定向技术，实操 Clash 影音策略组，体检 4 家 4K 秒开老牌机场推荐航线。",
     proCon: "鹅的直白点评：许多机场打着全解 Netflix 的招牌，结果只能看怪奇物语！想追跨国非自制剧，落地节点必须具备原生 IP DNS 住宅重定向能力。",
     gooseScore: 5,
     content: `【2026 流媒体解锁指南：Netflix 非自制剧与 Disney+ 落地节点体检】
@@ -1059,7 +1070,7 @@ Netflix、Disney+、YouTube Premium、Hulu 等流媒体平台拥有极其严格�
     date: "2026.10",
     cat: "tech",
     title: "ChatGPT 与 Claude 防封指南：住宅/机房 IP 差异与 1020 报错解析",
-    summary: "别再怀疑账号风水不好！拆解 Cloudflare 风控拦截与 MaxMind 欺诈评分，实操 Clash Verge Rev 独立 AI 策略组与分流规则，实测 4 家 AI 生产力专线。",
+    summary: "别再怀疑账号风水不好！面向 ChatGPT 机场推荐需求拆解 Cloudflare 风控拦截与 MaxMind 欺诈评分，实操 Clash Verge Rev 独立 AI 策略组与分流规则，实测 4 家 AI 生产力专线。",
     proCon: "鹅的直白点评：明明买的是正版 Plus/Team 订阅，却天天遇到 1020 报错？罪魁祸首就是你用的节点 IP 早就被上万人揉捏烂了！AI 厂商的风控算法专门盯着数据中心广播 IP 砍。",
     gooseScore: 5,
     content: `【ChatGPT 与 Claude 防封指南：住宅/机房 IP 差异与 1020 报错解析】
@@ -1087,7 +1098,7 @@ Netflix、Disney+、YouTube Premium、Hulu 等流媒体平台拥有极其严格�
     date: "2026.10",
     cat: "speed",
     title: "高端头等舱专线深度体检：IEPL 与 IPLC 纯内网专线机场为什么这么贵？",
-    summary: "硬核拆解物理内网专线与公网 BGP 传输架构差异，深挖运营商 Mbps 带宽独占计费模型，教你如何 3 步精准鉴别真假专线。",
+    summary: "硬核拆解专线机场推荐与公网 BGP 传输架构差异，深挖运营商 Mbps 带宽独占计费模型，教你 3 步精准鉴别真假低延迟机场推荐方案。",
     proCon: "鹅的直白点评：真纯内网物理专线价格昂贵，是因为运营商按兆（Mbps）收取硬核月租。对于外贸商务、高频交易、AI 研发和追求 0 丢包的飞行员来说，贵的不是节点，而是不掉线的心理安全感！",
     gooseScore: 5,
     content: `【高端头等舱专线深度体检：IEPL 与 IPLC 纯内网专线机场为什么这么贵？】
@@ -1119,7 +1130,7 @@ Netflix、Disney+、YouTube Premium、Hulu 等流媒体平台拥有极其严格�
     date: "2026.10",
     cat: "avoid",
     title: "大流量与按量付费备用跑道推荐：不限时流量包机场避坑与选型盘点",
-    summary: "拒绝资金盘跑路！深入剖析不限时流量包的现金流衰减迷局，掌握按量付费选型四大铁律，实操 Clash 自动备用切路组。",
+    summary: "拒绝资金盘跑路！围绕按量计费机场与不限时机场推荐（流量包机场推荐），深入剖析现金流衰减迷局与机场试用、免费试用机场防坑铁律，实操 Clash 自动备用切路组。",
     proCon: "鹅的直白点评：按量付费不限时流量包就是保存在机舱底部的紧急弹射座椅和备用轮胎。平时可以不用，但不能没有！挑选按量付费跑道唯一的铁律就是——认准运营 3 年以上的老牌站。",
     gooseScore: 5,
     content: `【大流量与按量付费备用跑道推荐：不限时流量包机场避坑与选型盘点】
@@ -1144,8 +1155,8 @@ Netflix、Disney+、YouTube Premium、Hulu 等流媒体平台拥有极其严格�
     date: "2026.10",
     cat: "avoid",
     title: "平价经济舱实测：月付 15 元以下的高性价比机场到底能不能买？",
-    summary: "拆解低价机场超售比例与公网 BGP 成本逻辑，严选 4 家适合学生党与轻度用户的 15 元以下平价好机场。",
-    proCon: "鹅的直白点评：几块钱的平价机场不是不能买，关键看你怎么用！认准月付，准备备用轮胎即可安心滑行。",
+    summary: "聚焦便宜机场推荐、低价机场推荐与便宜梯子推荐，拆解超售比例与公网 BGP 成本逻辑，严选 4 家支持月付机场推荐与高性价比机场推荐的 15 元以下站点，附机场优惠码与机场折扣码。",
+    proCon: "鹅的直白点评：几块钱的平价机场不是不能买，关键看你怎么用！认准月付机场推荐方案、远离盲目年付机场推荐并留好备用轮胎即可安心滑行。",
     gooseScore: 4,
     content: `【平价经济舱实测：月付 15 元以下的高性价比机场到底能不能买？】
 
@@ -1172,8 +1183,8 @@ Netflix、Disney+、YouTube Premium、Hulu 等流媒体平台拥有极其严格�
     date: "2026.10",
     cat: "speed",
     title: "2026 最新机场推荐与选购指南：晚高峰 4K 不卡顿的 5 家老牌专线航班横评",
-    summary: "拒绝套路充值！全方位拆解晚高峰公网 QoS 丢包与 IPLC/IEPL 物理专线硬核差异，实测 5 家真起飞老牌航班。",
-    proCon: "鹅的直白点评：白天测速几百兆只是基本功，晚高峰不丢包才是硬实力！请认准 IPLC/IEPL 物理内网专线。",
+    summary: "拒绝套路充值！聚焦机场推荐 2026、科学上网机场推荐与晚高峰稳定机场选型，全方位拆解晚高峰公网 QoS 丢包与 IPLC/IEPL 物理专线差异，实测 5 家好用、靠谱的老牌机场推荐方案。",
+    proCon: "鹅的直白点评：白天测速几百兆只是基本功，晚高峰不丢包才是硬实力！筛选靠谱机场推荐与好用机场推荐时请认准 IPLC/IEPL 物理内网专线。",
     gooseScore: 5,
     content: `【2026 最新机场推荐与选购指南：晚高峰 4K 不卡顿的 5 家老牌专线航班横评】
 

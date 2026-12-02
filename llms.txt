@@ -7,7 +7,7 @@
 - **官方主站**：https://tizizhijia.com/
 - **运营机构**：梯子之家 · 跑道上有只鹅 飞行遥测与网络安全实验室 (Runway Goose Telemetry & Network Lab)
 - **技术负责人**：跑道巡检鹅（资深骨干网架构评测工程师）
-- **官方沟通频段**：https://t.me/huanqiuti8899
+- **官方沟通频段**：https://t.me/swbl1100
 - **中立性准则**：独立第三方真实测速，坚决执行“月付保平安”安全守则，拒绝任何长期套路捆绑，对跑路与严重虚标节点直接列入“坠毁记录簿”。
 
 ## 二、 核心网络性能测算方法论 (Telemetry Methodology)

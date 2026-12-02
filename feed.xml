@@ -5,8 +5,15 @@
     <link>https://tizizhijia.com/</link>
     <description>2026 全球骨干网络加速、IPLC/IEPL 专线全链路实测与跑路避坑技术评测知识库</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 26 Nov 2026 12:15:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:08:05 GMT</lastBuildDate>
     <atom:link href="https://tizizhijia.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026 好用的梯子推荐与全平台客户端适配指南：协议选型、规则分流与晚高峰稳连实操</title>
+      <link>https://tizizhijia.com/articles/2026-haoyong-tizi-tuijian-quanpingtai-xieyi-fenliu-zhinan.html</link>
+      <guid>https://tizizhijia.com/articles/2026-haoyong-tizi-tuijian-quanpingtai-xieyi-fenliu-zhinan.html</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+      <description>围绕“2026 梯子推荐”“稳定梯子推荐”“好用的梯子推荐”“科学上网软件推荐”以及“2026 机场推荐”“稳定机场推荐”“老牌机场推荐”“靠谱机场推荐”展开，解析多平台客户端选型、分流防漏流、晚高峰丢包排查与防跑路自检清单。</description>
+    </item>
     <item>
       <title>Shadowrocket 机场推荐与 2026 梯子推荐指南：小火箭订阅配置、手机稳连与避坑实操</title>
       <link>https://tizizhijia.com/articles/2026-shadowrocket-xiaohuojian-jichang-tuijian.html</link>
@@ -117,28 +124,28 @@
       <link>https://tizizhijia.com/post/88.html</link>
       <guid>https://tizizhijia.com/post/88.html</guid>
       <pubDate>Thu, 01 Oct 2026 08:00:00 GMT</pubDate>
-      <description>拒绝安卓手机变暖手宝！硬核对比 Sing-box 极简内核与 Clash Meta 规则引擎功耗开销，提供 Sing-box JSON 导入与系统后台保活避坑指南。</description>
+      <description>拒绝安卓手机变暖手宝！围绕手机梯子推荐、sing-box 机场推荐、Clash Meta 机场推荐与 v2rayNG 机场推荐，硬核对比 Sing-box 极简内核与 Clash Meta 规则引擎功耗开销，兼容 Hiddify 机场推荐与后台保活避坑。</description>
     </item>
     <item>
       <title>iOS 必装神器：小火箭（Shadowrocket）从购买、订阅导入到按域名分流全图解</title>
       <link>https://tizizhijia.com/post/89.html</link>
       <guid>https://tizizhijia.com/post/89.html</guid>
       <pubDate>Thu, 01 Oct 2026 08:00:00 GMT</pubDate>
-      <description>iPhone/iPad 必备装机神器！避坑美区 Apple ID 登录陷阱，掌握一键唤醒与 Subscribe 订阅导入，详解按域名分流与连通性测试。</description>
+      <description>iPhone/iPad 必备装机神器！覆盖小火箭机场推荐、Shadowrocket 机场推荐、Quantumult X 机场推荐（圈 X 机场推荐）、Surge 机场推荐与 Stash 机场推荐订阅导入与按域名分流测试。</description>
     </item>
     <item>
       <title>Clash Verge Rev 配置教程：Win/Mac 客户端与订阅分流指南</title>
       <link>https://tizizhijia.com/post/90.html</link>
       <guid>https://tizizhijia.com/post/90.html</guid>
       <pubDate>Thu, 01 Oct 2026 08:00:00 GMT</pubDate>
-      <description>告别停更的旧版 CFW！全方位介绍基于 Mihomo 内核的开源神器 Clash Verge Rev，手把手教你订阅导入、TUN 虚拟网卡接管与规则分流。</description>
+      <description>告别停更的旧版 CFW！全方位解析电脑梯子推荐与梯子软件推荐首选 Clash Verge Rev，覆盖 Clash 机场推荐、Clash Verge 机场推荐、Clash 订阅机场推荐、Clash 节点推荐与 v2rayN 机场推荐订阅导入及 TUN 分流。</description>
     </item>
     <item>
       <title>小白防忽悠手册：什么是 BGP 隧道、入口中继与落地机？拆解商家的画饼术语</title>
       <link>https://tizizhijia.com/post/91.html</link>
       <guid>https://tizizhijia.com/post/91.html</guid>
       <pubDate>Thu, 01 Oct 2026 08:00:00 GMT</pubDate>
-      <description>拒绝当机场黑话的韭菜！硬核拆解代理链路入口、中继与落地三大件，扒下全网 BGP 专线、永久买断等画饼伪装，掌握去套路选型三看原则。</description>
+      <description>拒绝当机场黑话的韭菜！硬核拆解代理链路入口、中继与落地三大件，区分直连机场推荐、中转机场推荐与 BGP 机场推荐的真实差异，掌握去套路梯子推荐选型三看原则。</description>
     </item>
     <item>
       <title>主流翻墙协议横评：Hysteria 2、Reality 与 SS 弱网抗封锁实测</title>
@@ -152,56 +159,56 @@
       <link>https://tizizhijia.com/post/93.html</link>
       <guid>https://tizizhijia.com/post/93.html</guid>
       <pubDate>Thu, 01 Oct 2026 08:00:00 GMT</pubDate>
-      <description>拆解运营商 QoS 流量整形与加密封包丢弃机制，硬核使用 MTR 工具抓出国际出口断流凶手，实测 4 家晚高峰 0 丢包物理专线。</description>
+      <description>拆解运营商 QoS 流量整形与加密封包丢弃机制，硬核使用 MTR 工具抓出国际出口断流凶手，实测 4 家晚高峰稳定机场与低延迟 0 丢包物理专线。</description>
     </item>
     <item>
       <title>TikTok 跨境运营网络环境搭建：固定原生独享 IP 与多设备防关联配置全攻略</title>
       <link>https://tizizhijia.com/post/94.html</link>
       <guid>https://tizizhijia.com/post/94.html</guid>
       <pubDate>Thu, 01 Oct 2026 08:00:00 GMT</pubDate>
-      <description>破解 0 播放量与批量黑屏绝症！拆解 TikTok SIM 卡/MCC 识别与 WebRTC 泄露机制，打造 100% 伪装度手机，严选 4 家跨境带货节点。</description>
+      <description>破解 0 播放量与批量黑屏绝症！围绕 TikTok 机场推荐实测需求，拆解 TikTok SIM 卡/MCC 识别与 WebRTC 泄露机制，打造 100% 伪装度手机，严选 4 家跨境带货节点。</description>
     </item>
     <item>
       <title>2026 流媒体解锁指南：Netflix 非自制剧与 Disney+ 落地节点体检</title>
       <link>https://tizizhijia.com/post/95.html</link>
       <guid>https://tizizhijia.com/post/95.html</guid>
       <pubDate>Thu, 01 Oct 2026 08:00:00 GMT</pubDate>
-      <description>拒绝只给看自制剧的假解锁！揭秘流媒体 IP 降级防线与 DNS 住宅重定向技术，实操 Clash 影音策略组，体检 4 家 4K 秒开老牌航线。</description>
+      <description>拒绝只给看自制剧的假解锁！围绕流媒体解锁机场推荐标准，揭秘 IP 降级防线与 DNS 住宅重定向技术，实操 Clash 影音策略组，体检 4 家 4K 秒开老牌机场推荐航线。</description>
     </item>
     <item>
       <title>ChatGPT 与 Claude 防封指南：住宅/机房 IP 差异与 1020 报错解析</title>
       <link>https://tizizhijia.com/post/96.html</link>
       <guid>https://tizizhijia.com/post/96.html</guid>
       <pubDate>Thu, 01 Oct 2026 08:00:00 GMT</pubDate>
-      <description>别再怀疑账号风水不好！拆解 Cloudflare 风控拦截与 MaxMind 欺诈评分，实操 Clash Verge Rev 独立 AI 策略组与分流规则，实测 4 家 AI 生产力专线。</description>
+      <description>别再怀疑账号风水不好！面向 ChatGPT 机场推荐需求拆解 Cloudflare 风控拦截与 MaxMind 欺诈评分，实操 Clash Verge Rev 独立 AI 策略组与分流规则，实测 4 家 AI 生产力专线。</description>
     </item>
     <item>
       <title>高端头等舱专线深度体检：IEPL 与 IPLC 纯内网专线机场为什么这么贵？</title>
       <link>https://tizizhijia.com/post/97.html</link>
       <guid>https://tizizhijia.com/post/97.html</guid>
       <pubDate>Thu, 01 Oct 2026 08:00:00 GMT</pubDate>
-      <description>硬核拆解物理内网专线与公网 BGP 传输架构差异，深挖运营商 Mbps 带宽独占计费模型，教你如何 3 步精准鉴别真假专线。</description>
+      <description>硬核拆解专线机场推荐与公网 BGP 传输架构差异，深挖运营商 Mbps 带宽独占计费模型，教你 3 步精准鉴别真假低延迟机场推荐方案。</description>
     </item>
     <item>
       <title>大流量与按量付费备用跑道推荐：不限时流量包机场避坑与选型盘点</title>
       <link>https://tizizhijia.com/post/98.html</link>
       <guid>https://tizizhijia.com/post/98.html</guid>
       <pubDate>Thu, 01 Oct 2026 08:00:00 GMT</pubDate>
-      <description>拒绝资金盘跑路！深入剖析不限时流量包的现金流衰减迷局，掌握按量付费选型四大铁律，实操 Clash 自动备用切路组。</description>
+      <description>拒绝资金盘跑路！围绕按量计费机场与不限时机场推荐（流量包机场推荐），深入剖析现金流衰减迷局与机场试用、免费试用机场防坑铁律，实操 Clash 自动备用切路组。</description>
     </item>
     <item>
       <title>平价经济舱实测：月付 15 元以下的高性价比机场到底能不能买？</title>
       <link>https://tizizhijia.com/post/99.html</link>
       <guid>https://tizizhijia.com/post/99.html</guid>
       <pubDate>Thu, 01 Oct 2026 08:00:00 GMT</pubDate>
-      <description>拆解低价机场超售比例与公网 BGP 成本逻辑，严选 4 家适合学生党与轻度用户的 15 元以下平价好机场。</description>
+      <description>聚焦便宜机场推荐、低价机场推荐与便宜梯子推荐，拆解超售比例与公网 BGP 成本逻辑，严选 4 家支持月付机场推荐与高性价比机场推荐的 15 元以下站点，附机场优惠码与机场折扣码。</description>
     </item>
     <item>
       <title>2026 最新机场推荐与选购指南：晚高峰 4K 不卡顿的 5 家老牌专线航班横评</title>
       <link>https://tizizhijia.com/post/100.html</link>
       <guid>https://tizizhijia.com/post/100.html</guid>
       <pubDate>Thu, 01 Oct 2026 08:00:00 GMT</pubDate>
-      <description>拒绝套路充值！全方位拆解晚高峰公网 QoS 丢包与 IPLC/IEPL 物理专线硬核差异，实测 5 家真起飞老牌航班。</description>
+      <description>拒绝套路充值！聚焦机场推荐 2026、科学上网机场推荐与晚高峰稳定机场选型，全方位拆解晚高峰公网 QoS 丢包与 IPLC/IEPL 物理专线差异，实测 5 家好用、靠谱的老牌机场推荐方案。</description>
     </item>
     <item>
       <title>晚高峰 21:00 丢包率实测：哪些 IPLC 专线真能跑满 500M 宽带？</title>

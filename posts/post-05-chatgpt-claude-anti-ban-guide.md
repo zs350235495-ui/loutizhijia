@@ -1,6 +1,6 @@
 # ChatGPT 与 Claude 防封指南：住宅/机房 IP 差异与 1020 报错解析
 
-> **关键词**: ChatGPT解除限制 | Claude封号解决 | 原生IP机场 | OpenAI 1020 | 住宅IP代理
+> **关键词**: ChatGPT 机场推荐 | Claude封号解决 | 原生IP机场 | OpenAI 1020 | 住宅IP代理
 > **发布日期**: 2026年10月  
 > **作者**: 跑道上有只鹅 (站长鹅)
 
@@ -20,7 +20,7 @@
 2. **无限循环人机验证**：点击“我是人类”后，选红绿灯、选斑马线选了十几轮依然无法通过；
 3. **Claude 账号刚注册即封禁**：刚充值完 Anthropic 官方订阅，次日登陆直接显示 `Your account has been disabled`。
 
-为什么看 YouTube 4K 顺畅无比的节点，在 AI 官网面前却屡屡受阻？本篇文章中，鹅将带你彻底剥开 AI 厂商的风控机制，并给出包含 **IP 分级鉴别** 与 **Clash 自动化分流** 的终极防封指南。
+为什么看 YouTube 4K 顺畅无比的节点，在 AI 官网面前却屡屡受阻？如果你正在寻找真正纯净稳定的 **ChatGPT 机场推荐**方案，本篇文章中鹅将带你彻底剥开 AI 厂商的风控机制，并给出包含 **IP 分级鉴别** 与 **Clash 自动化分流** 的终极防封指南。
 
 ---
 
@@ -115,7 +115,7 @@ rules:
 ---
 
 ### 1. 环球梯 HuanqiuTi —— 全节点 BGP/专线与 23ms 低延迟
-- **官方直达通道**: [🛫 办理登机牌（环球梯 HuanqiuTi 官网直达 (专属7折码 HQ66)）➔](/go.html?id=huanqiuti)
+- **官方直达通道**: [🛫 办理登机牌（环球梯 HuanqiuTi 官网直达 (专属7折码 HQ66)）➔](/go/huanqiuti)
 
 - **线路类型**: 全节点 BGP / IPLC 专线优化
 - **AI 解锁率**: 100% 顺畅通过 ChatGPT / Claude 无感验证
@@ -127,7 +127,7 @@ rules:
 ---
 
 ### 2. 闪电鼠 Shandianshu —— TikTok 与 AI 专项优化
-- **官方直达通道**: [🛫 办理登机牌（闪电鼠 Shandianshu 官网直达 (专属7折码 sds88)）➔](/go.html?id=shandianshu)
+- **官方直达通道**: [🛫 办理登机牌（闪电鼠 Shandianshu 官网直达 (专属7折码 sds88)）➔](/go/shandianshu)
 
 - **线路类型**: 全线 IEPL 专线
 - **AI 解锁率**: 针对 OpenAI 官方 API 及 Web 端防封进行策略组优化
@@ -139,7 +139,7 @@ rules:
 ---
 
 ### 3. 神行加速 Shenxing —— 50+ 多国家冗余节点
-- **官方直达通道**: [🛫 办理登机牌（神行加速 Shenxing 官网直达 (专属7折码 sx0077)）➔](/go.html?id=shenxing)
+- **官方直达通道**: [🛫 办理登机牌（神行加速 Shenxing 官网直达 (专属7折码 sx0077)）➔](/go/shenxing)
 
 - **线路类型**: 全 IPLC / IEPL 专线
 - **AI 解锁率**: 覆盖美、日、新、英等多国原生 IP 策略
@@ -151,7 +151,7 @@ rules:
 ---
 
 ### 4. 库洛米 Kuromis —— 深港/苏日专线与低延迟 UDP
-- **官方直达通道**: [🛫 办理登机牌（库洛米 Kuromis 官网直达）➔](/go.html?id=kuromi)
+- **官方直达通道**: [🛫 办理登机牌（库洛米 Kuromis 官网直达）➔](/go/kuromi)
 
 - **线路类型**: 深港专线 / 苏日专线 · 自研技术架构
 - **AI 解锁率**: 高端原生 IP 支持，UDP 响应极快

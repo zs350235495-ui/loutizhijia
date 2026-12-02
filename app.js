@@ -363,7 +363,7 @@
     src = src.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (match, text, url) => {
       const isAffOrExternal = url.startsWith('/go.html') || url.startsWith('/go/') || url.startsWith('http://') || url.startsWith('https://');
       if (isAffOrExternal) {
-        return `<a href="${url}" class="prose-link" target="_blank" rel="nofollow sponsored noopener noreferrer">${text}</a>`;
+        return `<a href="${url}" class="prose-link" target="_blank" rel="nofollow noopener noreferrer">${text}</a>`;
       }
       return `<a href="${url}" class="prose-link">${text}</a>`;
     });
@@ -455,7 +455,7 @@
         </td>
         <td>
           <div class="action-btns-cell">
-            <a href="${item.url}" target="_blank" rel="noopener noreferrer nofollow sponsored" class="btn-boarding">办理登机牌 (直达官网)</a>
+            <a href="${item.url}" target="_blank" rel="nofollow noopener noreferrer" class="btn-boarding">办理登机牌 (直达官网)</a>
             <button class="btn-promo-copy" onclick="copyPromoCode('${item.promoCode}')">
               🔑 机长暗号: ${item.promoCode} (点击复制)
             </button>
@@ -482,7 +482,7 @@
       price: "￥14.70 /月",
       promoCode: "HQ66",
       gooseScore: 5,
-      url: "/go.html?id=huanqiuti",
+      url: "/go/huanqiuti",
       reportPostId: 100
     },
     {
@@ -499,7 +499,7 @@
       price: "￥16.10 /月",
       promoCode: "dly88",
       gooseScore: 5,
-      url: "/go.html?id=dalaoyun",
+      url: "/go/dalaoyun",
       reportPostId: 101
     },
     {
@@ -516,7 +516,7 @@
       price: "￥15.40 /月",
       promoCode: "yjx888",
       gooseScore: 5,
-      url: "/go.html?id=yunjiexian",
+      url: "/go/yunjiexian",
       reportPostId: 93
     },
     {
@@ -533,7 +533,7 @@
       price: "￥15.40 /月",
       promoCode: "sds88",
       gooseScore: 5,
-      url: "/go.html?id=shandianshu",
+      url: "/go/shandianshu",
       reportPostId: 94
     },
     {
@@ -550,7 +550,7 @@
       price: "￥16.10 /月",
       promoCode: "sx0077",
       gooseScore: 5,
-      url: "/go.html?id=shenxing",
+      url: "/go/shenxing",
       reportPostId: 96
     },
     {
@@ -567,7 +567,7 @@
       price: "￥6.40 /月起",
       promoCode: "JLY888",
       gooseScore: 4,
-      url: "/go.html?id=jilianyun",
+      url: "/go/jilianyun",
       reportPostId: 98
     }
   ];
@@ -633,7 +633,7 @@
               </button>
             </div>
             <div class="inspect-card-actions">
-              <a href="${item.url}" target="_blank" rel="noopener noreferrer nofollow sponsored" class="btn-boarding" style="padding: 10px; text-align: center; justify-content: center;">
+              <a href="${item.url}" target="_blank" rel="nofollow noopener noreferrer" class="btn-boarding" style="padding: 10px; text-align: center; justify-content: center;">
                 办理登机牌 (官网直达)
               </a>
               <a href="#/post/${item.reportPostId}" class="btn-inspect-report">

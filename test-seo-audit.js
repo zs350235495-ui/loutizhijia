@@ -22,7 +22,7 @@ assert(indexHtml.includes('https://schema.org'), 'index.html 包含 Schema.org �
 assert(indexHtml.includes('"@type": "WebSite"'), 'index.html 包含 WebSite 实体');
 assert(indexHtml.includes('"@type": "Organization"'), 'index.html 包含 Organization 实体');
 assert(indexHtml.includes('"@type": "Person"'), 'index.html 包含权威作者 Person 实体');
-assert(indexHtml.includes('https://t.me/huanqiuti8899'), 'index.html 声明了官方 Telegram 触点');
+assert(indexHtml.includes('https://t.me/swbl1100'), 'index.html 声明了官方 Telegram 触点');
 assert(indexHtml.includes('"@type": "CollectionPage"'), 'index.html 包含 CollectionPage 实体');
 assert(indexHtml.includes('"@type": "ItemList"'), 'index.html 包含 ItemList 实体');
 assert(indexHtml.includes('"@type": "FAQPage"'), 'index.html 包含 FAQPage 实体');
@@ -60,8 +60,8 @@ assert(articleHtml.includes('name="description"'), 'article.html 包含 meta des
 const robotsTxt = fs.readFileSync('robots.txt', 'utf8');
 assert(robotsTxt.includes('User-agent: Googlebot'), 'robots.txt 显式支持 Googlebot');
 assert(robotsTxt.includes('User-agent: Bingbot'), 'robots.txt 显式支持 Bingbot');
-// go.html 不可被 robots 屏蔽，否则爬虫读不到 noindex 且触发 Bing "Blocked by robots.txt" 报错
-assert(!/^Disallow:\s*\/go/m.test(robotsTxt), 'robots.txt 未屏蔽 /go 路由 (改由 noindex 隔离，避免 Bing Blocked by robots.txt)');
+// 禁止爬虫顺着 /go/ 302 中转路径爬出站外，锁住站内权重
+assert(/^Disallow:\s*\/go\//m.test(robotsTxt), 'robots.txt 已配置 Disallow: /go/ 锁住站内权重');
 const headersTxt = fs.readFileSync('_headers', 'utf8');
 assert(/\/go\.html\s+X-Robots-Tag:\s*noindex/.test(headersTxt), '_headers 为 /go.html 下发 X-Robots-Tag: noindex');
 assert(robotsTxt.includes('User-agent: GPTBot'), 'robots.txt 显式支持 GPTBot');

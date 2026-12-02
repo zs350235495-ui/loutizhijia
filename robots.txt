@@ -1,19 +1,22 @@
-# 注意：/go.html 与 /go/* 跳转承接页不再通过 robots.txt 屏蔽。
-# 原因：被 robots 屏蔽的页面爬虫无法读取其 noindex 指令，且会触发 Bing "Blocked by robots.txt" 报错。
-# 现改由 X-Robots-Tag 响应头 (_headers) + 页面 <meta name="robots" content="noindex"> 保证不被收录，
-# 站内所有出站链接均已标注 rel="nofollow sponsored"。
+# 站内权重锁定与爬虫抓取规则：
+# 1. 通过 Disallow: /go/ 禁止搜索引擎蜘蛛顺着 302 中转路径爬出站外，防止站内权重流失。
+# 2. 同时在 _headers 中对 /go/* 与 /go.html 下发 X-Robots-Tag: noindex, nofollow, noarchive，
+#    站内所有 /go/* 跳转链接均标注 rel="nofollow noopener noreferrer" target="_blank"。
 
 User-agent: *
 Allow: /
+Disallow: /go/
 Disallow: /build-ssg.js
 Disallow: /submit-indexnow.js
 
 # Google & Bing Web Crawlers (Full DOM Rendering)
 User-agent: Googlebot
 Allow: /
+Disallow: /go/
 
 User-agent: Bingbot
 Allow: /
+Disallow: /go/
 
 # Mainstream AI & LLM Search Crawlers (Explicit Open Access)
 User-agent: GPTBot

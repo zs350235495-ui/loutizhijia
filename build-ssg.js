@@ -115,7 +115,7 @@ function parseMarkdownToHTML(markdownText) {
   src = src.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (match, text, url) => {
     const isAffOrExternal = url.startsWith('/go.html') || url.startsWith('/go/') || url.startsWith('http://') || url.startsWith('https://');
     if (isAffOrExternal) {
-      return `<a href="${url}" class="prose-link" target="_blank" rel="nofollow sponsored noopener noreferrer">${text}</a>`;
+      return `<a href="${url}" class="prose-link" target="_blank" rel="nofollow noopener noreferrer">${text}</a>`;
     }
     return `<a href="${url}" class="prose-link">${text}</a>`;
   });
@@ -245,7 +245,7 @@ function buildArticlePageHTML(item, markdownText, allFeedData = []) {
           "jobTitle": "网络性能与安全架构工程师",
           "url": "https://tizizhijia.com/#/about",
           "sameAs": [
-            "https://t.me/huanqiuti8899"
+            "https://t.me/swbl1100"
           ]
         },
         "publisher": {
