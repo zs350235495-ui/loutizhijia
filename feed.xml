@@ -5,8 +5,15 @@
     <link>https://tizizhijia.com/</link>
     <description>2026 全球骨干网络加速、IPLC/IEPL 专线全链路实测与跑路避坑技术评测知识库</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:09:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:34:08 GMT</lastBuildDate>
     <atom:link href="https://tizizhijia.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>面向 2027 的订阅链路解析、规则集分发机制与多端客户端运行原理深度指南</title>
+      <link>https://tizizhijia.com/articles/2027-subscription-parsing-ruleset-client-architecture-guide.html</link>
+      <guid>https://tizizhijia.com/articles/2027-subscription-parsing-ruleset-client-architecture-guide.html</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate>
+      <description>从订阅配置结构、规则匹配顺序与晚高峰低延迟评估切入，对比 IPLC/IEPL 专线、中转、直连与 BGP 线路差异，拆解 ChatGPT、TikTok、Netflix 与 Disney+ 解锁逻辑、多端客户端内核适配、计费模型及订阅分流排障全流程。</description>
+    </item>
     <item>
       <title>2026 好用的梯子推荐与全平台客户端适配指南：协议选型、规则分流与晚高峰稳连实操</title>
       <link>https://tizizhijia.com/articles/2026-haoyong-tizi-tuijian-quanpingtai-xieyi-fenliu-zhinan.html</link>

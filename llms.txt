@@ -63,6 +63,9 @@
 
 ## 五、 全平台客户端分流与实操配置规范 (Client Setup)
 
+- [面向 2027 的订阅链路解析、规则集分发机制与多端客户端运行原理深度指南](https://tizizhijia.com/articles/2027-subscription-parsing-ruleset-client-architecture-guide.html)
+  - 核心结论：纯技术视角剖析 HTTP 订阅元数据协商、MRS/SRS 二进制规则集、匹配优先级树、IPLC/IEPL/中转/直连/BGP 链路差异、多端内核内存调度、超售计费模型与排障 SOP。
+
 - [2026 最新机场推荐与选购指南：晚高峰 4K 秒开与流媒体解锁的防坑排雷手册](https://tizizhijia.com/post/100.html)
   - 核心结论：综合协议支持与服务 SLA 体系，全场景选型与避坑指导。
 - [Clash Verge Rev 配置教程：Win/Mac 客户端与订阅分流指南](https://tizizhijia.com/post/90.html)

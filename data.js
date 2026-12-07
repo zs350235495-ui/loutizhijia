@@ -424,6 +424,17 @@ const boardData = [
 
 const feedData = [
   {
+    id: "2027-subscription-parsing-ruleset-client-architecture-guide",
+    code: "SUB-ARCHITECTURE-2027",
+    date: "2026-12-07",
+    cat: "tech",
+    title: "面向 2027 的订阅链路解析、规则集分发机制与多端客户端运行原理深度指南",
+    summary: "从订阅配置结构、规则匹配顺序与晚高峰低延迟评估切入，对比 IPLC/IEPL 专线、中转、直连与 BGP 线路差异，拆解 ChatGPT、TikTok、Netflix 与 Disney+ 解锁逻辑、多端客户端内核适配、计费模型及订阅分流排障全流程。",
+    proCon: "技术研报导读：同一条订阅在不同终端和时段表现迥异，根源在于订阅解析方式、规则优先级顺序、传输层拓扑与本地内核内存调度。理清底层机制并配合短期实测，远比盲目对比榜单更可靠。",
+    url: "/articles/2027-subscription-parsing-ruleset-client-architecture-guide.html",
+    gooseScore: 5
+  },
+  {
     id: "2026-haoyong-tizi-tuijian-quanpingtai-xieyi-fenliu-zhinan",
     code: "MULTI-PLATFORM-2026",
     date: "2026-12-02",
